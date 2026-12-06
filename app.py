@@ -61,7 +61,7 @@ chart = (alt.Chart(long)
                  y=alt.Y("index:Q", title=f"Index ({int(idx['fy'].min())} = 100)", scale=alt.Scale(zero=False)),
                  color=alt.Color("line:N", title=None,
                                  scale=alt.Scale(domain=["Published tuition", "Everyday prices (CPI)"],
-                                                 range=["#D98E04", "#1B2A4A"]),
+                                                 range=["#D98E04", "#C0392B"]),
                                  legend=alt.Legend(orient="top")),
                  strokeDash=alt.StrokeDash("line:N", legend=None,
                                            scale=alt.Scale(domain=["Published tuition", "Everyday prices (CPI)"],
